@@ -1,0 +1,121 @@
+{
+  "tickets": [
+    {
+      "id": "release-transfer",
+      "title": "Перенос релиза в правильные карточки VK",
+      "description": "Заявка на перенос релиза в другую карточку артиста ВКонтакте",
+
+      "fields": [
+        {
+          "id": "artist_name",
+          "name": "Имя артиста",
+          "question": "Укажите имя артиста",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "correct_profile",
+          "name": "Правильный профиль",
+          "question": "Отправьте ссылку на правильный профиль или укажите правильное имя артиста, если нужна новая карточка",
+          "type": "profile_or_name",
+          "required": true
+        },
+        {
+          "id": "incorrect_profile",
+          "name": "Неправильный профиль",
+          "question": "Отправьте ссылку на неправильный профиль",
+          "type": "url",
+          "required": true
+        },
+        {
+          "id": "release_url",
+          "name": "Ссылка на релиз",
+          "question": "Отправьте ссылку на релиз",
+          "type": "url",
+          "required": true
+        },
+        {
+          "id": "upc",
+          "name": "UPC",
+          "question": "Укажите UPC или напишите «Пропустить», если его нет",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+
+    {
+      "id": "content_id",
+      "title": "Удаление Content ID",
+      "description": "Заявка на снятие Content ID с релиза",
+
+      "fields": [
+        {
+          "id": "artist_name",
+          "name": "Имя артиста",
+          "question": "Укажите имя артиста",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "track_name",
+          "name": "Название трека",
+          "question": "Укажите название трека",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "release_url",
+          "name": "Ссылка на релиз",
+          "question": "Отправьте ссылку на релиз",
+          "type": "url",
+          "required": true
+        },
+        {
+          "id": "upc",
+          "name": "UPC",
+          "question": "Укажите UPC, если он есть",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+
+    {
+      "id": "content_id",
+      "title": "Удаление Content ID",
+      "description": "Заявка на снятие Content ID с релиза",
+
+      "fields": [
+        {
+          "id": "artist_name",
+          "name": "Имя артиста",
+          "question": "Укажите имя артиста",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "track_name",
+          "name": "Название трека",
+          "question": "Укажите название трека",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "release_url",
+          "name": "Ссылка на релиз",
+          "question": "Отправьте ссылку на релиз",
+          "type": "url",
+          "required": true
+        },
+        {
+          "id": "upc",
+          "name": "UPC",
+          "question": "Укажите UPC, если он есть",
+          "type": "text",
+          "required": false
+        }
+      ]
+    }
+  ]
+}
